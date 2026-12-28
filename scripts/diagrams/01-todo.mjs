@@ -239,7 +239,7 @@ save('10-flow', flow('修改和删除的数据流向', [front, route, db], [
 ], '增加、查看、修改、删除全部完成'))
 
 // ---------- 第 11 步 ----------
-save('11-tree', tree('最终的完整项目结构', [
+save('11-tree', tree('第一部分的完整项目结构', [
   [0, 'todo-app/'],
   [1, '.gitignore', '使用 Git 时才需要'],
   [1, 'frontend/'],
@@ -259,3 +259,116 @@ save('11-tree', tree('最终的完整项目结构', [
   [2, 'pyproject.toml', '依赖列表'],
   [2, 'todo.db', '数据库，自动生成']
 ]))
+
+// ========== 第二部分：登录 ==========
+/** 从第 12 步开始的完整结构。marks: { 文件名: ['new' | 'mod', 说明] }；without 列出此时还没有的文件 */
+const projectTree = (title, marks, without = []) => tree(title, [
+  [0, 'todo-app/'],
+  [1, '.gitignore'],
+  [1, 'frontend/'],
+  [2, 'api.js'],
+  [2, 'app.js'],
+  [2, 'index.html'],
+  [1, 'backend/'],
+  [2, '.venv/'],
+  [2, 'app/'],
+  [3, '__init__.py'],
+  [3, 'database.py'],
+  [3, 'main.py'],
+  [3, 'security.py'],
+  [3, 'routers/'],
+  [4, '__init__.py'],
+  [4, 'auth.py'],
+  [4, 'todos.py'],
+  [2, 'poetry.lock'],
+  [2, 'poetry.toml'],
+  [2, 'pyproject.toml'],
+  [2, 'todo.db']
+].filter(([, name]) => !without.includes(name)).map(([depth, name]) => {
+  const [status, note] = marks[name] ?? []
+  return [depth, name, note, status]
+}))
+const auth = ['登录路由', 'routers/auth.py']
+
+// ---------- 第 12 步 ----------
+save('12-tree', projectTree('第 12 步的完整项目结构', {
+  'auth.py': ['new', '注册接口'],
+  'database.py': ['mod', '创建 users 表'],
+  'main.py': ['mod', '注册登录路由']
+}, ['api.js', 'security.py']))
+save('12-flow', flow('密码被原样保存', [['测试页面', '/docs'], auth, db], [
+  { from: 0, to: 1, label: 'POST /auth/register', note: '密码：todo-test-123' },
+  { from: 1, to: 2, label: 'INSERT', note: '写入 todo-test-123', state: 'bad' },
+  { from: 1, to: 0, label: '201 Created', note: '返回内容不含密码' }
+], '拿到数据库的人能看到所有密码'))
+
+// ---------- 第 13 步 ----------
+save('13-tree', projectTree('第 13 步的完整项目结构', {
+  'security.py': ['new', '密码哈希'],
+  'auth.py': ['mod', '注册时计算哈希值'],
+  'database.py': ['mod', '字段改为 password_hash'],
+  'poetry.lock': ['mod', '自动更新'],
+  'pyproject.toml': ['mod', '自动加入 pwdlib']
+}, ['api.js']))
+save('13-flow', flow('只保存密码的哈希值', [['测试页面', '/docs'], auth, ['哈希函数', 'security.py'], db], [
+  { from: 0, to: 1, label: 'register', note: '密码：todo-test-123' },
+  { from: 1, to: 2, label: 'hash_password' },
+  { from: 2, to: 1, label: '$argon2id$...', note: '无法直接还原成密码' },
+  { from: 1, to: 3, label: 'INSERT', note: '只写入哈希值' }
+], '数据库里不再出现真实密码'))
+
+// ---------- 第 14 步 ----------
+save('14-flow', flow('登录一次，之后自动认出用户', [['浏览器', '保存 Cookie'], ['后端', 'auth.py / security.py'], ['数据库', 'users / sessions']], [
+  { from: 0, to: 1, label: 'POST /auth/login', note: '用户名和密码' },
+  { from: 1, to: 2, label: '验证密码', note: '通过后保存新的令牌' },
+  { from: 1, to: 0, label: '200 + Cookie', note: 'Cookie 里是令牌' },
+  { from: 0, to: 1, label: 'GET /auth/me', note: '自动带上 Cookie' },
+  { from: 1, to: 2, label: '查找令牌', note: '找到对应的用户' },
+  { from: 1, to: 0, label: '200 OK', note: '返回当前用户' }
+], '密码只在登录时发送一次'))
+
+// ---------- 第 15 步 ----------
+save('15-tree', projectTree('第 15 步的完整项目结构', {
+  'api.js': ['new', '所有请求'],
+  'app.js': ['mod', '切换登录区和 todo 区'],
+  'index.html': ['mod', '加入登录表单'],
+  'main.py': ['mod', '允许携带 Cookie']
+}))
+const button = (x, y, w, label) =>
+  rect(x, y, w, 28, { fill: '#f1f5f9', stroke: '#94a3b8', r: 4 }) + text(x + w / 2, y + 19, label, { anchor: 'middle' })
+const field = (y, value) => rect(24, y, 220, 28, { stroke: '#94a3b8', r: 3 }) + text(34, y + 19, value)
+save('15-login', browser('登录页面', SITE, 208, [
+  text(24, 48, '我的 Todo', { size: 28, bold: true }),
+  field(72, 'xiaoming'),
+  field(114, '•••••••••••••'),
+  button(24, 158, 52, '登录'),
+  button(84, 158, 52, '注册')
+]))
+save('15-todos', browser('登录后的页面', SITE, 252, [
+  text(24, 48, '我的 Todo', { size: 28, bold: true }),
+  text(24, 91, '你好，xiaoming', { size: 16 }),
+  button(148, 72, 52, '退出'),
+  // 复用列表部分，去掉标题并下移
+  `<g transform="translate(0 44)">${todoPage([['学习全栈', true], ['测试存储', false]], { full: true }).slice(1).join('')}</g>`
+]))
+
+// ---------- 第 16 步 ----------
+save('16-flow', flow('每个人只能操作自己的数据', [['xiaoming 的网页', '编号 1'], ['后端', 'security.py / todos.py'], db], [
+  { from: 0, to: 1, label: 'GET /todos', note: '带上 Cookie' },
+  { from: 1, to: 2, label: '查找令牌', note: '确认是用户 1' },
+  { from: 1, to: 2, label: 'SELECT', note: 'WHERE user_id = 1' },
+  { from: 1, to: 0, label: '200 OK', note: '只有自己的 todo' },
+  { from: 0, to: 1, label: 'DELETE /todos/5', note: '这是 xiaohong 的 todo' },
+  { from: 1, to: 0, label: '404 Not Found', note: '编号和主人不匹配，没有删除', state: 'bad' }
+], '每个人的数据互相隔离', 'ok'))
+save('16-tree', projectTree('第二部分的完整项目结构', {
+  'api.js': [null, '所有请求'],
+  'app.js': [null, '页面交互'],
+  'index.html': [null, '登录区和 todo 区'],
+  'database.py': [null, '数据库连接、建表和迁移'],
+  'main.py': [null, '后端入口'],
+  'security.py': [null, '密码哈希，确认当前用户'],
+  'auth.py': [null, '注册、登录、退出'],
+  'todos.py': [null, 'todo 接口'],
+  'todo.db': [null, 'todos、users、sessions 三张表']
+}))

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="614" viewBox="0 0 760 614" role="img" aria-label="最终的完整项目结构">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="614" viewBox="0 0 760 614" role="img" aria-label="第一部分的完整项目结构">
 <rect x="0.5" y="0.5" width="759" height="613" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
-<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">最终的完整项目结构</text>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">第一部分的完整项目结构</text>
 <path d="M28 66h7l2 3h9v12h-18z" fill="#f59e0b"/>
 <text x="54" y="78" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">todo-app/</text>
 <path d="M36 88v30" stroke="#d1d5db"/>

@@ -1,8 +1,8 @@
-# 第 11 步：完整代码与回顾
+# 第 11 步：第一部分完整代码与回顾
 
-## 最终结构
+## 项目结构
 
-![最终项目结构：frontend 中有 index.html 和 app.js，backend 中有 app、数据库和 Poetry 文件](./images/11-tree.svg)
+![第一部分结束时的项目结构：frontend 中有 index.html 和 app.js，backend 中有 app、数据库和 Poetry 文件](./images/11-tree.svg)
 
 ## 启动命令
 
@@ -313,3 +313,9 @@ def delete_todo(todo_id: int):
 - 增加“只看未完成”的筛选。
 - 让 todo 的标题可以修改（提示：给 `TodoUpdate` 增加字段）。
 - 在后端也拒绝空标题，因为别人可以绕过网页直接调用接口。
+
+## 当前的问题
+
+现在的 Todo 没有登录，所有人看到和修改的都是同一份数据，所以还不能放到公网上给别人用。
+
+**下一步：** 进入第二部分，给 Todo 加上登录。

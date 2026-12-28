@@ -62,8 +62,9 @@ export function browser(title, url, height, draw) {
   ])
 }
 
-/** 数据流图。lanes: [名称, 说明]；steps: { from, to, label, note, state: 'ok' | 'bad' | 'blocked' } */
-export function flow(title, lanes, steps, result) {
+/** 数据流图。lanes: [名称, 说明]；steps: { from, to, label, note, state: 'ok' | 'bad' | 'blocked' }
+ *  结论的颜色默认由 steps 决定，也可以用 resultState 指定 'ok' 或 'bad' */
+export function flow(title, lanes, steps, result, resultState) {
   const gap = (W - 40) / lanes.length, cx = (i) => 20 + gap * (i + 0.5)
   const boxW = Math.min(gap - 24, 190), top = 126, ROW = 60
   const end = top + steps.length * ROW
@@ -91,7 +92,7 @@ export function flow(title, lanes, steps, result) {
     body.push(text(mid - tw / 2 + 24, y - 12, label, { size: 13, mono: true, fill: color }))
     if (note) body.push(rect(mid - nw / 2, y + 8, nw, 17, { fill: '#f8fafc', r: 3 }), text(mid, y + 21, note, { size: 12, fill: COLOR.muted, anchor: 'middle' }))
   })
-  const bad = steps.some((s) => s.state && s.state !== 'ok')
+  const bad = resultState ? resultState === 'bad' : steps.some((s) => s.state && s.state !== 'ok')
   body.push(rect(20, end + 12, W - 40, 36, { fill: bad ? COLOR.badBg : COLOR.newBg }))
   body.push(text(W / 2, end + 35, result, { fill: bad ? COLOR.bad : COLOR.new, anchor: 'middle', bold: true }))
   return svg(end + 64, title, body)

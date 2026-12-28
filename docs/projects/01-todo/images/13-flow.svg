@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="只保存密码的哈希值">
+<rect x="0.5" y="0.5" width="759" height="429" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">只保存密码的哈希值</text>
+<path d="M110 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="32" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="110" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">测试页面</text>
+<text x="110" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">/docs</text>
+<path d="M290 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="212" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="290" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">登录路由</text>
+<text x="290" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">routers/auth.py</text>
+<path d="M470 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="392" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="470" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">哈希函数</text>
+<text x="470" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">security.py</text>
+<path d="M650 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="572" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="650" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">数据库</text>
+<text x="650" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">todo.db</text>
+<path d="M110 152H288" stroke="#2563eb" stroke-width="2"/>
+<path d="M288 152l-9 -5v10z" fill="#2563eb"/>
+<rect x="151" y="125" width="98" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="161" cy="135" r="9" fill="#2563eb"/>
+<text x="161" y="139" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="175" y="140" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">register</text>
+<rect x="115" y="160" width="170" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="200" y="173" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">密码：todo-test-123</text>
+<path d="M290 212H468" stroke="#2563eb" stroke-width="2"/>
+<path d="M468 212l-9 -5v10z" fill="#2563eb"/>
+<rect x="311" y="185" width="138" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="321" cy="195" r="9" fill="#2563eb"/>
+<text x="321" y="199" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="335" y="200" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">hash_password</text>
+<path d="M470 272H292" stroke="#2563eb" stroke-width="2"/>
+<path d="M292 272l9 -5v10z" fill="#2563eb"/>
+<rect x="311" y="245" width="138" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="321" cy="255" r="9" fill="#2563eb"/>
+<text x="321" y="259" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">3</text>
+<text x="335" y="260" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">$argon2id$...</text>
+<rect x="295" y="280" width="170" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="380" y="293" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">无法直接还原成密码</text>
+<path d="M290 332H648" stroke="#2563eb" stroke-width="2"/>
+<path d="M648 332l-9 -5v10z" fill="#2563eb"/>
+<rect x="429" y="305" width="82" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="439" cy="315" r="9" fill="#2563eb"/>
+<text x="439" y="319" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">4</text>
+<text x="453" y="320" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">INSERT</text>
+<rect x="360" y="340" width="220" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="470" y="353" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">只写入哈希值</text>
+<rect x="20" y="378" width="720" height="36" rx="6" fill="#dcfce7" stroke="none"/>
+<text x="380" y="401" font-size="14" fill="#15803d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">数据库里不再出现真实密码</text>
+</svg>

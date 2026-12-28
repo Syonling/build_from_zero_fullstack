@@ -6,7 +6,7 @@
 
 ## 项目一：Todo 待办清单
 
-做一个能添加、查看、完成和删除待办的网页，走通前端、后端、数据库的完整流程。
+做一个能添加、查看、完成和删除待办的网页，走通前端、后端、数据库的完整流程，再加上登录，支持多人使用。
 
 **[从这里开始 →](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/)**
 
@@ -17,6 +17,7 @@
 | [后端（第 4–6 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/04-backend.html) | 用 Poetry 创建后端，定义路由，连接前后端 |
 | [数据库（第 7–9 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/07-database.html) | 创建 SQLite 数据库，保存数据，测试存储 |
 | [完善（第 10–11 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/10-update-delete.html) | 加上完成和删除，对照完整代码 |
+| [登录（第 12–16 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/12-register.html) | 注册和登录，用哈希保存密码，让每个人只能操作自己的数据 |
 
 ## 开始之前
 

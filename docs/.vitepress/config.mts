@@ -40,7 +40,17 @@ const todoSidebar = [
     text: '完善',
     items: [
       { text: '10. 完成和删除', link: '/projects/01-todo/10-update-delete' },
-      { text: '11. 完整代码与回顾', link: '/projects/01-todo/11-summary' }
+      { text: '11. 第一部分回顾', link: '/projects/01-todo/11-summary' }
+    ]
+  },
+  {
+    text: '登录',
+    items: [
+      { text: '12. 创建用户，写注册接口', link: '/projects/01-todo/12-register' },
+      { text: '13. 用哈希保存密码', link: '/projects/01-todo/13-password-hash' },
+      { text: '14. 登录和退出', link: '/projects/01-todo/14-login' },
+      { text: '15. 注册和登录页面', link: '/projects/01-todo/15-login-page' },
+      { text: '16. 只能操作自己的数据', link: '/projects/01-todo/16-ownership' }
     ]
   }
 ]
