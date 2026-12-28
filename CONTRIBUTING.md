@@ -29,6 +29,12 @@ npm run diagrams
 
 绘图函数在 `scripts/diagrams/lib.mjs`，新项目可以直接复用。图片需要和手册里的文字、代码一起更新。
 
+## 起始代码
+
+`starter/` 是 Todo 手册完成后的代码，第 23 步的“最终的完整代码”直接读取这里的文件。修改手册第 12–22 步的代码时，要同步修改 `starter/`。
+
+后续项目从 `starter/` 开始，不重复讲 Todo 已经教过的内容。
+
 ## 新增项目
 
 1. 新建 `docs/projects/02-xxx/`，在里面写 `index.md` 和各步骤。

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="公网访问的路线">
+<rect x="0.5" y="0.5" width="759" height="429" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">公网访问的路线</text>
+<path d="M110 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="32" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="110" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">浏览器</text>
+<text x="110" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">todo.example.com</text>
+<path d="M290 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="212" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="290" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">Caddy</text>
+<text x="290" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">80 / 443 端口</text>
+<path d="M470 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="392" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="470" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">Todo 程序</text>
+<text x="470" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">app:8000</text>
+<path d="M650 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="572" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="650" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">服务器硬盘</text>
+<text x="650" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">data/</text>
+<path d="M110 152H288" stroke="#2563eb" stroke-width="2"/>
+<path d="M288 152l-9 -5v10z" fill="#2563eb"/>
+<rect x="163" y="125" width="74" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="173" cy="135" r="9" fill="#2563eb"/>
+<text x="173" y="139" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="187" y="140" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">HTTPS</text>
+<rect x="115" y="160" width="170" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="200" y="173" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">内容加密传输</text>
+<path d="M290 212H468" stroke="#2563eb" stroke-width="2"/>
+<path d="M468 212l-9 -5v10z" fill="#2563eb"/>
+<rect x="337" y="185" width="86" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="347" cy="195" r="9" fill="#2563eb"/>
+<text x="347" y="199" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="361" y="200" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">转发请求</text>
+<rect x="295" y="220" width="170" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="380" y="233" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">在服务器内部</text>
+<path d="M470 272H648" stroke="#2563eb" stroke-width="2"/>
+<path d="M648 272l-9 -5v10z" fill="#2563eb"/>
+<rect x="517" y="245" width="86" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="527" cy="255" r="9" fill="#2563eb"/>
+<text x="527" y="259" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">3</text>
+<text x="541" y="260" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">读写数据</text>
+<rect x="475" y="280" width="170" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="560" y="293" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">数据库和图片</text>
+<path d="M470 332H112" stroke="#2563eb" stroke-width="2"/>
+<path d="M112 332l9 -5v10z" fill="#2563eb"/>
+<rect x="247" y="305" width="86" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="257" cy="315" r="9" fill="#2563eb"/>
+<text x="257" y="319" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">4</text>
+<text x="271" y="320" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">返回结果</text>
+<rect x="180" y="340" width="220" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="290" y="353" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">经过 Caddy 返回</text>
+<rect x="20" y="378" width="720" height="36" rx="6" fill="#dcfce7" stroke="none"/>
+<text x="380" y="401" font-size="14" fill="#15803d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">所有人都能用网址访问</text>
+</svg>

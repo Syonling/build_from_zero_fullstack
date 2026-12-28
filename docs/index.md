@@ -12,7 +12,7 @@ hero:
 
 features:
   - title: 01 Todo
-    details: 用原生 HTML/JS、FastAPI 和 SQLite 做一个待办清单，走通前端、后端、数据库全流程。
+    details: 用原生 HTML/JS、FastAPI 和 SQLite 做一个待办清单，走通前端、后端、数据库，再加上登录、图片上传和部署。
     link: /projects/01-todo/
     linkText: 开始
 ---

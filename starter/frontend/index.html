@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>我的 Todo</title>
+    <style>
+      li:has(input:checked) span {
+        text-decoration: line-through;
+      }
+      li img {
+        display: block;
+        max-width: 240px;
+        margin: 8px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>我的 Todo</h1>
+
+    <section id="auth-view" hidden>
+      <form id="auth-form">
+        <p>
+          <input id="username" type="text" placeholder="用户名（3–20 个字）"
+            autocomplete="username" minlength="3" maxlength="20" required />
+        </p>
+        <p>
+          <input id="password" type="password" placeholder="密码（至少 8 位）"
+            autocomplete="current-password" minlength="8" maxlength="64" required />
+        </p>
+        <button type="submit" value="login">登录</button>
+        <button type="submit" value="register">注册</button>
+      </form>
+    </section>
+
+    <section id="todo-view" hidden>
+      <p>
+        <span id="current-user"></span>
+        <button id="logout-button" type="button">退出</button>
+      </p>
+      <input id="todo-input" type="text" placeholder="要做什么？" />
+      <button id="add-button" type="button">添加</button>
+      <ul id="todo-list"></ul>
+    </section>
+
+    <script src="api.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

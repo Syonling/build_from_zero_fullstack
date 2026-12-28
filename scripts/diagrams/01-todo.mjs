@@ -372,3 +372,154 @@ save('16-tree', projectTree('第二部分的完整项目结构', {
   'todos.py': [null, 'todo 接口'],
   'todo.db': [null, 'todos、users、sessions 三张表']
 }))
+
+// ========== 第三、四部分：上传和部署 ==========
+/** 从第 17 步开始的完整结构，用法和 projectTree 相同 */
+const fullTree = (title, marks, without = []) => tree(title, [
+  [0, 'todo-app/'],
+  [1, '.dockerignore'],
+  [1, '.env'],
+  [1, '.gitignore'],
+  [1, 'Caddyfile'],
+  [1, 'Dockerfile'],
+  [1, 'compose.yaml'],
+  [1, 'frontend/'],
+  [2, 'api.js'],
+  [2, 'app.js'],
+  [2, 'index.html'],
+  [1, 'backend/'],
+  [2, '.venv/'],
+  [2, 'app/'],
+  [3, '__init__.py'],
+  [3, 'config.py'],
+  [3, 'database.py'],
+  [3, 'main.py'],
+  [3, 'security.py'],
+  [3, 'storage.py'],
+  [3, 'routers/'],
+  [4, '__init__.py'],
+  [4, 'auth.py'],
+  [4, 'images.py'],
+  [4, 'todos.py'],
+  [2, 'uploads/'],
+  [2, 'poetry.lock'],
+  [2, 'poetry.toml'],
+  [2, 'pyproject.toml'],
+  [2, 'todo.db']
+].filter(([, name]) => !without.includes(name)).map(([depth, name]) => {
+  const [status, note] = marks[name] ?? []
+  return [depth, name, note, status]
+}))
+const DEPLOY = ['.dockerignore', '.env', 'Caddyfile', 'Dockerfile', 'compose.yaml']
+const images = ['图片路由', 'routers/images.py']
+
+// ---------- 第 17 步 ----------
+save('17-tree', fullTree('第 17 步的完整项目结构', {
+  '.gitignore': ['mod', '忽略 uploads'],
+  'images.py': ['new', '上传接口'],
+  'uploads/': ['new', '保存图片，自动生成'],
+  'database.py': ['mod', '增加 image 字段'],
+  'main.py': ['mod', '注册图片路由'],
+  'poetry.lock': ['mod', '自动更新'],
+  'pyproject.toml': ['mod', '自动加入 python-multipart']
+}, [...DEPLOY, 'config.py', 'storage.py']))
+save('17-flow', flow('图片和数据分开保存', [['测试页面', '/docs'], images, ['硬盘', 'uploads/'], db], [
+  { from: 0, to: 1, label: 'PUT 图片', note: '/todos/1/image' },
+  { from: 1, to: 2, label: '写入文件', note: 'photo.jpg' },
+  { from: 1, to: 3, label: 'UPDATE', note: '只保存文件名 photo.jpg' },
+  { from: 1, to: 0, label: '204' }
+], '能上传了，但还没有检查文件'))
+
+// ---------- 第 18 步 ----------
+save('18-flow', flow('检查通过后才保存', [['测试页面', '/docs'], images, ['文件处理', 'storage.py'], ['硬盘', 'uploads/']], [
+  { from: 0, to: 1, label: 'PUT 图片', note: '检查主人和大小' },
+  { from: 1, to: 2, label: 'save_image', note: '检查文件开头的内容' },
+  { from: 2, to: 3, label: '写入文件', note: '使用新的随机文件名' },
+  { from: 1, to: 0, label: '204', note: '检查通过' },
+  { from: 1, to: 0, label: '413 / 415', note: '文件太大或不是图片', state: 'bad' }
+], '不合格的文件不会写入硬盘', 'ok'))
+
+// ---------- 第 19 步 ----------
+const todoLine = (y, title) => [
+  `<circle cx="42" cy="${y - 5}" r="3" fill="${COLOR.text}"/>`,
+  rect(56, y - 13, 15, 15, { stroke: '#94a3b8', r: 3 }),
+  text(78, y, title, { size: 16 }),
+  button(158, y - 19, 72, '选择文件'),
+  text(238, y, '未选择任何文件', { size: 13 }),
+  button(340, y - 19, 52, '删除')
+]
+save('19-ui', browser('显示图片的 Todo', SITE, 400, [
+  text(24, 48, '我的 Todo', { size: 28, bold: true }),
+  text(24, 91, '你好，xiaoming', { size: 16 }),
+  button(148, 72, 52, '退出'),
+  rect(24, 116, 200, 28, { stroke: '#94a3b8', r: 3 }),
+  text(34, 135, '要做什么？', { fill: '#9ca3af' }),
+  button(232, 116, 52, '添加'),
+  ...todoLine(182, '学习全栈'),
+  rect(56, 200, 200, 126, { fill: '#bfdbfe', r: 0 }),
+  '<circle cx="216" cy="232" r="14" fill="#fde047"/>',
+  '<path d="M56 326l62 -76l44 50l28 -30l66 56z" fill="#22c55e"/>',
+  ...todoLine(364, '测试存储')
+]))
+
+// ---------- 第 20 步 ----------
+save('20-tree', fullTree('第 20 步的完整项目结构', {
+  'config.py': ['new', '读取环境变量'],
+  'auth.py': ['mod', 'Cookie 设置，限制登录次数'],
+  'database.py': ['mod', '使用 DATA_DIR'],
+  'storage.py': ['mod', '使用 DATA_DIR']
+}, DEPLOY))
+
+// ---------- 第 21 步 ----------
+save('21-flow', flow('网页和接口使用同一个地址', [['浏览器', '127.0.0.1:8000'], ['后端', 'main.py'], ['网页文件', 'frontend/'], ['接口', 'routers/']], [
+  { from: 0, to: 1, label: 'GET /', note: '打开网页' },
+  { from: 1, to: 2, label: '读取文件' },
+  { from: 2, to: 0, label: 'index.html' },
+  { from: 0, to: 1, label: 'GET /todos', note: '请求数据' },
+  { from: 1, to: 3, label: '交给路由' },
+  { from: 3, to: 0, label: '返回 JSON' }
+], '只有一个地址，不再需要 CORS'))
+save('21-tree', fullTree('第 21 步的完整项目结构', {
+  '.dockerignore': ['new', '不打包的文件'],
+  'Dockerfile': ['new', '怎样打包'],
+  'compose.yaml': ['new', '怎样启动'],
+  'api.js': ['mod', '去掉后端地址'],
+  'config.py': ['mod', '网页文件的位置'],
+  'main.py': ['mod', '删除 CORS，提供网页']
+}, ['.env', 'Caddyfile']))
+
+// ---------- 第 22 步 ----------
+save('22-flow', flow('公网访问的路线', [['浏览器', 'todo.example.com'], ['Caddy', '80 / 443 端口'], ['Todo 程序', 'app:8000'], ['服务器硬盘', 'data/']], [
+  { from: 0, to: 1, label: 'HTTPS', note: '内容加密传输' },
+  { from: 1, to: 2, label: '转发请求', note: '在服务器内部' },
+  { from: 2, to: 3, label: '读写数据', note: '数据库和图片' },
+  { from: 2, to: 0, label: '返回结果', note: '经过 Caddy 返回' }
+], '所有人都能用网址访问'))
+
+// ---------- 第 23 步 ----------
+save('23-flow', flow('更新网站的流程', [['自己的电脑', '修改并测试'], ['GitHub', '保存代码'], ['服务器', 'todo-app/']], [
+  { from: 0, to: 1, label: 'git push' },
+  { from: 1, to: 2, label: 'git pull' },
+  { from: 2, to: 2, label: 'docker compose up -d --build', note: '重新打包并启动' }
+], 'data 文件夹不变，数据不会丢失'))
+save('23-tree', fullTree('最终的完整项目结构', {
+  '.dockerignore': [null, '不打包的文件'],
+  '.env': [null, '域名，只在服务器上'],
+  '.gitignore': [null, '不提交的文件'],
+  'Caddyfile': [null, 'HTTPS 和转发'],
+  'Dockerfile': [null, '怎样打包'],
+  'compose.yaml': [null, '怎样启动'],
+  'api.js': [null, '所有请求'],
+  'app.js': [null, '页面交互'],
+  'index.html': [null, '页面'],
+  'config.py': [null, '读取环境变量'],
+  'database.py': [null, '数据库连接、建表和迁移'],
+  'main.py': [null, '后端入口'],
+  'security.py': [null, '密码哈希，确认当前用户'],
+  'storage.py': [null, '保存和删除图片'],
+  'auth.py': [null, '注册、登录、退出'],
+  'images.py': [null, '上传和查看图片'],
+  'todos.py': [null, 'todo 接口'],
+  'uploads/': [null, '本地的图片'],
+  'todo.db': [null, '本地的数据库']
+}))

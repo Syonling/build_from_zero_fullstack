@@ -126,7 +126,7 @@ poetry run python -m sqlite3 todo.db "SELECT id, title, user_id FROM todos"
 3. 用 `DELETE /todos/{todo_id}` 删除小红的编号，应该返回 `404`。
 4. 调用 `POST /auth/logout`，再调用 `GET /todos`，应该返回 `401`。
 
-**第二部分完成了。** 现在的 Todo 支持多人使用，每个人的数据互相隔离。
+**第二部分完成了。** 现在的 Todo 支持多人使用，每个人的数据互相隔离。下一部分会给 todo 加上图片。
 
 ## 第二部分的完整代码
 

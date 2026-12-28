@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="824" viewBox="0 0 760 824" role="img" aria-label="第 20 步的完整项目结构">
+<rect x="0.5" y="0.5" width="759" height="823" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">第 20 步的完整项目结构</text>
+<path d="M28 66h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="54" y="78" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">todo-app/</text>
+<path d="M36 88v30" stroke="#d1d5db"/>
+<path d="M58 94h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="82" y="108" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">.gitignore</text>
+<path d="M36 118v30" stroke="#d1d5db"/>
+<path d="M56 126h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="82" y="138" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">frontend/</text>
+<path d="M36 148v30" stroke="#d1d5db"/>
+<path d="M64 148v30" stroke="#d1d5db"/>
+<path d="M86 154h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="168" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">api.js</text>
+<path d="M36 178v30" stroke="#d1d5db"/>
+<path d="M64 178v30" stroke="#d1d5db"/>
+<path d="M86 184h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="198" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">app.js</text>
+<path d="M36 208v30" stroke="#d1d5db"/>
+<path d="M64 208v30" stroke="#d1d5db"/>
+<path d="M86 214h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="228" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">index.html</text>
+<path d="M36 238v30" stroke="#d1d5db"/>
+<path d="M56 246h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="82" y="258" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">backend/</text>
+<path d="M36 268v30" stroke="#d1d5db"/>
+<path d="M64 268v30" stroke="#d1d5db"/>
+<path d="M84 276h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="110" y="288" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">.venv/</text>
+<path d="M36 298v30" stroke="#d1d5db"/>
+<path d="M64 298v30" stroke="#d1d5db"/>
+<path d="M84 306h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="110" y="318" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">app/</text>
+<path d="M36 328v30" stroke="#d1d5db"/>
+<path d="M64 328v30" stroke="#d1d5db"/>
+<path d="M92 328v30" stroke="#d1d5db"/>
+<path d="M114 334h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="348" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">__init__.py</text>
+<rect x="12" y="359" width="736" height="28" rx="6" fill="#f0fdf4" stroke="none"/>
+<path d="M36 358v30" stroke="#d1d5db"/>
+<path d="M64 358v30" stroke="#d1d5db"/>
+<path d="M92 358v30" stroke="#d1d5db"/>
+<path d="M114 364h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="378" font-size="14" fill="#15803d" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">config.py</text>
+<text x="390" y="378" font-size="13" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start">读取环境变量</text>
+<rect x="688" y="363" width="44" height="21" rx="10" fill="#dcfce7" stroke="none"/><text x="710" y="378" font-size="12" fill="#15803d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">新建</text>
+<rect x="12" y="389" width="736" height="28" rx="6" fill="#fffbeb" stroke="none"/>
+<path d="M36 388v30" stroke="#d1d5db"/>
+<path d="M64 388v30" stroke="#d1d5db"/>
+<path d="M92 388v30" stroke="#d1d5db"/>
+<path d="M114 394h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="408" font-size="14" fill="#b45309" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">database.py</text>
+<text x="390" y="408" font-size="13" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start">使用 DATA_DIR</text>
+<rect x="688" y="393" width="44" height="21" rx="10" fill="#fef3c7" stroke="none"/><text x="710" y="408" font-size="12" fill="#b45309" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">修改</text>
+<path d="M36 418v30" stroke="#d1d5db"/>
+<path d="M64 418v30" stroke="#d1d5db"/>
+<path d="M92 418v30" stroke="#d1d5db"/>
+<path d="M114 424h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="438" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">main.py</text>
+<path d="M36 448v30" stroke="#d1d5db"/>
+<path d="M64 448v30" stroke="#d1d5db"/>
+<path d="M92 448v30" stroke="#d1d5db"/>
+<path d="M114 454h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="468" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">security.py</text>
+<rect x="12" y="479" width="736" height="28" rx="6" fill="#fffbeb" stroke="none"/>
+<path d="M36 478v30" stroke="#d1d5db"/>
+<path d="M64 478v30" stroke="#d1d5db"/>
+<path d="M92 478v30" stroke="#d1d5db"/>
+<path d="M114 484h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="138" y="498" font-size="14" fill="#b45309" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">storage.py</text>
+<text x="390" y="498" font-size="13" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start">使用 DATA_DIR</text>
+<rect x="688" y="483" width="44" height="21" rx="10" fill="#fef3c7" stroke="none"/><text x="710" y="498" font-size="12" fill="#b45309" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">修改</text>
+<path d="M36 508v30" stroke="#d1d5db"/>
+<path d="M64 508v30" stroke="#d1d5db"/>
+<path d="M92 508v30" stroke="#d1d5db"/>
+<path d="M112 516h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="138" y="528" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">routers/</text>
+<path d="M36 538v30" stroke="#d1d5db"/>
+<path d="M64 538v30" stroke="#d1d5db"/>
+<path d="M92 538v30" stroke="#d1d5db"/>
+<path d="M120 538v30" stroke="#d1d5db"/>
+<path d="M142 544h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="166" y="558" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">__init__.py</text>
+<rect x="12" y="569" width="736" height="28" rx="6" fill="#fffbeb" stroke="none"/>
+<path d="M36 568v30" stroke="#d1d5db"/>
+<path d="M64 568v30" stroke="#d1d5db"/>
+<path d="M92 568v30" stroke="#d1d5db"/>
+<path d="M120 568v30" stroke="#d1d5db"/>
+<path d="M142 574h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="166" y="588" font-size="14" fill="#b45309" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">auth.py</text>
+<text x="390" y="588" font-size="13" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start">Cookie 设置，限制登录次数</text>
+<rect x="688" y="573" width="44" height="21" rx="10" fill="#fef3c7" stroke="none"/><text x="710" y="588" font-size="12" fill="#b45309" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">修改</text>
+<path d="M36 598v30" stroke="#d1d5db"/>
+<path d="M64 598v30" stroke="#d1d5db"/>
+<path d="M92 598v30" stroke="#d1d5db"/>
+<path d="M120 598v30" stroke="#d1d5db"/>
+<path d="M142 604h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="166" y="618" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">images.py</text>
+<path d="M36 628v30" stroke="#d1d5db"/>
+<path d="M64 628v30" stroke="#d1d5db"/>
+<path d="M92 628v30" stroke="#d1d5db"/>
+<path d="M120 628v30" stroke="#d1d5db"/>
+<path d="M142 634h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="166" y="648" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">todos.py</text>
+<path d="M36 658v30" stroke="#d1d5db"/>
+<path d="M64 658v30" stroke="#d1d5db"/>
+<path d="M84 666h7l2 3h9v12h-18z" fill="#f59e0b"/>
+<text x="110" y="678" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start" font-weight="600">uploads/</text>
+<path d="M36 688v30" stroke="#d1d5db"/>
+<path d="M64 688v30" stroke="#d1d5db"/>
+<path d="M86 694h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="708" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">poetry.lock</text>
+<path d="M36 718v30" stroke="#d1d5db"/>
+<path d="M64 718v30" stroke="#d1d5db"/>
+<path d="M86 724h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="738" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">poetry.toml</text>
+<path d="M36 748v30" stroke="#d1d5db"/>
+<path d="M64 748v30" stroke="#d1d5db"/>
+<path d="M86 754h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="768" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">pyproject.toml</text>
+<path d="M36 778v30" stroke="#d1d5db"/>
+<path d="M64 778v30" stroke="#d1d5db"/>
+<path d="M86 784h9l4 4v13h-13z" fill="#fff" stroke="#64748b"/>
+<text x="110" y="798" font-size="14" fill="#1f2937" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">todo.db</text>
+</svg>

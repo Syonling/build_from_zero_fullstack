@@ -76,6 +76,15 @@ export function flow(title, lanes, steps, result, resultState) {
     body.push(text(cx(i), 93, note, { size: 12, mono: true, fill: COLOR.muted, anchor: 'middle' }))
   })
   steps.forEach(({ from, to, label, note, state = 'ok' }, i) => {
+    if (from === to) {
+      const y = top + i * ROW + 26
+      body.push(rect(cx(from) - 120, y - 24, 240, 42, { fill: '#eff6ff', stroke: COLOR.blue }))
+      body.push(`<circle cx="${cx(from) - 106}" cy="${y - 11}" r="9" fill="${COLOR.blue}"/>`)
+      body.push(text(cx(from) - 106, y - 7, i + 1, { size: 11, fill: '#fff', anchor: 'middle', bold: true }))
+      body.push(text(cx(from) - 92, y - 7, label, { size: 12, mono: true, fill: COLOR.blue }))
+      if (note) body.push(text(cx(from), y + 11, note, { size: 12, fill: COLOR.muted, anchor: 'middle' }))
+      return
+    }
     const y = top + i * ROW + 26, dir = to > from ? 1 : -1
     const color = state === 'ok' ? COLOR.blue : COLOR.bad
     const x1 = cx(from), mid = (cx(from) + cx(to)) / 2

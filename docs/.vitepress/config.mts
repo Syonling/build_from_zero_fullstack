@@ -52,6 +52,23 @@ const todoSidebar = [
       { text: '15. 注册和登录页面', link: '/projects/01-todo/15-login-page' },
       { text: '16. 只能操作自己的数据', link: '/projects/01-todo/16-ownership' }
     ]
+  },
+  {
+    text: '上传图片',
+    items: [
+      { text: '17. 上传图片', link: '/projects/01-todo/17-upload' },
+      { text: '18. 让上传更安全', link: '/projects/01-todo/18-upload-check' },
+      { text: '19. 显示图片，清理旧文件', link: '/projects/01-todo/19-image-page' }
+    ]
+  },
+  {
+    text: '部署',
+    items: [
+      { text: '20. 上线前的准备', link: '/projects/01-todo/20-config' },
+      { text: '21. 合并地址，写 Docker 配置', link: '/projects/01-todo/21-docker' },
+      { text: '22. 部署到公网', link: '/projects/01-todo/22-deploy' },
+      { text: '23. 更新、备份与回顾', link: '/projects/01-todo/23-maintain' }
+    ]
   }
 ]
 
