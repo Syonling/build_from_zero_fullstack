@@ -2,25 +2,7 @@
 
 ## 最终结构
 
-```
-todo-app/
-├─ .gitignore
-├─ frontend/
-│  ├─ index.html           # 页面
-│  └─ app.js               # 交互和请求
-└─ backend/
-   ├─ pyproject.toml       # 依赖
-   ├─ poetry.lock
-   ├─ poetry.toml
-   ├─ todo.db              # 数据库，自动生成
-   └─ app/
-      ├─ __init__.py
-      ├─ main.py           # 入口
-      ├─ database.py       # 数据库连接和建表
-      └─ routers/
-         ├─ __init__.py
-         └─ todos.py       # todo 接口
-```
+![最终项目结构：frontend 中有 index.html 和 app.js，backend 中有 app、数据库和 Poetry 文件](./images/11-tree.svg)
 
 ## 启动命令
 

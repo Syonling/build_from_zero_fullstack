@@ -11,6 +11,8 @@
 
 路由里的 `1` 是 todo 的 `id`，用来说明要操作哪一条。
 
+![PATCH 请求执行 UPDATE 并返回 200，DELETE 请求执行 DELETE 并返回 204](./images/10-flow.svg)
+
 ## 后端：修改完成状态
 
 ```python
@@ -166,6 +168,10 @@ async function deleteTodo(id) {
 后端删除成功后，才用 `item.remove()` 从页面移除，这样页面和数据库始终一致。
 
 ## 验证
+
+现在的网页是这样的：
+
+![已完成的 todo 有勾选和删除线，每条后面都有删除按钮](./images/10-ui.svg)
 
 1. 添加一条 todo，点击“删除”，它从列表中消失。
 2. 刷新网页，它没有再出现。

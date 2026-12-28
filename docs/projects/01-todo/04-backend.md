@@ -44,18 +44,9 @@ poetry env info --path
 
 ## 写第一个接口
 
-新建 `app` 文件夹和两个文件：
+新建 `app` 文件夹，以及里面的 `__init__.py`（空文件）和 `main.py`。其他标着“自动生成”的内容由 Poetry 创建，`.gitignore` 会在本步最后添加：
 
-```
-backend/
-├─ .venv/              # 自动生成
-├─ poetry.lock         # 自动生成，锁定依赖版本
-├─ poetry.toml         # 自动生成
-├─ pyproject.toml
-└─ app/
-   ├─ __init__.py      # 新建，空文件
-   └─ main.py          # 新建
-```
+![backend 中有 Poetry 自动生成的文件，以及新建的 app 文件夹，里面有 __init__.py 和 main.py](./images/04-tree.svg)
 
 ```python
 # backend/app/main.py
@@ -83,9 +74,7 @@ poetry run uvicorn app.main:app --reload
 
 打开 <http://127.0.0.1:8000/health>，应该看到：
 
-```json
-{"status":"ok"}
-```
+![浏览器显示 {"status":"ok"}](./images/04-ui.svg)
 
 ## 忽略不需要提交的文件
 

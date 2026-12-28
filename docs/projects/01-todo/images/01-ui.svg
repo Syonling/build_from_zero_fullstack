@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-label="文本框和按钮">
+<rect x="0.5" y="0.5" width="759" height="219" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<rect x="20" y="20" width="720" height="172" rx="8" fill="#fff" stroke="#d1d5db"/>
+<path d="M20 60h720" stroke="#d1d5db"/>
+<circle cx="40" cy="40" r="5.5" fill="#f87171"/>
+<circle cx="58" cy="40" r="5.5" fill="#fbbf24"/>
+<circle cx="76" cy="40" r="5.5" fill="#4ade80"/>
+<rect x="104" y="28" width="612" height="24" rx="12" fill="#f1f5f9" stroke="none"/>
+<text x="120" y="45" font-size="13" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">http://127.0.0.1:5500</text>
+<g transform="translate(20 60)"><text x="24" y="48" font-size="28" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">我的 Todo</text><rect x="24" y="72" width="200" height="28" rx="3" fill="#fff" stroke="#94a3b8"/><text x="34" y="91" font-size="14" fill="#9ca3af" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start">要做什么？</text><rect x="232" y="72" width="52" height="28" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="258" y="91" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">添加</text></g>
+<text x="736" y="210" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="end">示意图，实际样式可能略有不同</text>
+</svg>

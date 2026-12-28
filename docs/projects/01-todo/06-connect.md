@@ -26,6 +26,8 @@ Access to fetch at 'http://127.0.0.1:8000/todos' from origin
 
 端口不同，浏览器就认为是两个不同的来源。发送 JSON 前，浏览器会先用 `OPTIONS` 请求询问后端：“允许这个网页访问吗？”后端还不会回答，所以浏览器拦截了请求。这套规则叫 **CORS**（跨域资源共享）。
 
+![浏览器先发送 OPTIONS，后端返回 405，POST 被浏览器拦截](./images/06-blocked.svg)
+
 `/docs` 页面没有这个问题，因为它和接口在同一个地址下。
 
 ## 允许前端访问
@@ -64,7 +66,11 @@ app.include_router(todos.router)
 - 后端终端出现 `"POST /todos HTTP/1.1" 201 Created`。
 - 打开 <http://127.0.0.1:8000/todos>，能看到刚才的数据。
 
-前端和后端已经联通了。
+![网页列表中出现“学习全栈”](./images/06-ui.svg)
+
+前端和后端已经联通了，现在的数据流向是这样的：
+
+![OPTIONS 通过后发送 POST，后端存入内存并返回 201](./images/06-connected.svg)
 
 ## 当前的问题
 

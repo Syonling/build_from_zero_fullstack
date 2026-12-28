@@ -18,7 +18,9 @@ SQLite 没有专门的布尔类型，所以用 `0` 和 `1` 表示。`completed` 
 
 ## 写建表代码
 
-新建 `backend/app/database.py`：
+新建 `backend/app/database.py`。这一步完成后，项目结构是这样的：
+
+![app 中新建 database.py，修改 main.py，启动后 backend 中自动生成 todo.db](./images/07-tree.svg)
 
 ```python
 # backend/app/database.py
@@ -90,6 +92,8 @@ todo.db
 
 ## 当前的问题
 
-在网页上添加一条，再执行上面的查询，结果还是空的。路由仍然把数据放在内存的 `todos = []` 里，没有用到数据库。
+在网页上添加一条，再执行上面的查询，结果还是空的。路由仍然把数据放在内存的 `todos = []` 里，没有用到数据库：
+
+![网页提交的数据仍存在内存中，路由到数据库之间还没有连接](./images/07-flow.svg)
 
 **下一步：** 让路由读写数据库。

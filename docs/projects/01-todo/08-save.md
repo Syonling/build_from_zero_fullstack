@@ -114,7 +114,9 @@ poetry run python -m sqlite3 todo.db "SELECT * FROM todos"
 (1, '学习全栈', 0)
 ```
 
-数据已经存进数据库了。
+数据已经存进数据库了，现在的数据流向是这样的：
+
+![网页发送 POST，路由执行 INSERT，数据库生成 id，路由返回 201](./images/08-flow.svg)
 
 ## 当前的问题
 

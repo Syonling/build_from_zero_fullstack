@@ -6,6 +6,8 @@
 
 新建 `frontend/index.html`：
 
+![在 frontend 文件夹中新建 index.html](./images/01-tree.svg)
+
 ```html
 <!-- frontend/index.html -->
 <!DOCTYPE html>
@@ -43,7 +45,9 @@ python3 -m http.server 5500 --bind 127.0.0.1
 
 ## 验证
 
-打开 <http://127.0.0.1:5500>，应该看到标题、文本框和按钮，并且能输入文字。
+打开 <http://127.0.0.1:5500>，应该看到标题、文本框和按钮，并且能输入文字：
+
+![网页上有标题“我的 Todo”、一个文本框和“添加”按钮](./images/01-ui.svg)
 
 ## 当前的问题
 

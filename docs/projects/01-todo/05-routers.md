@@ -4,14 +4,7 @@
 
 接口会越来越多，全写在 `main.py` 里会很乱，所以按功能放进 `routers/`：
 
-```
-backend/app/
-├─ __init__.py
-├─ main.py
-└─ routers/
-   ├─ __init__.py     # 新建，空文件
-   └─ todos.py        # 新建
-```
+![第 5 步的完整项目结构：在 backend/app 中新建 routers 文件夹，里面有 __init__.py 和 todos.py，并修改 main.py](./images/05-tree.svg)
 
 ## 先写查询接口
 
@@ -88,6 +81,8 @@ FastAPI 会自动生成接口测试页面，不需要前端也能测试：
 { "title": "学习全栈" }
 ```
 
+![在 /docs 页面提交 POST /todos，返回 201](./images/05-docs.svg)
+
 应该返回状态码 `201` 和这条数据：
 
 ```json
@@ -97,6 +92,10 @@ FastAPI 会自动生成接口测试页面，不需要前端也能测试：
 再打开 <http://127.0.0.1:8000/todos>，列表里也有它。
 
 接着试一次错误的数据，提交 `{}`。后端会返回 `422`，因为缺少 `title`。这个检查由 FastAPI 自动完成。
+
+## 数据经过了哪里
+
+![测试页面的请求经过 main.py 交给 routers/todos.py，再存入内存](./images/05-flow.svg)
 
 ## 当前的问题
 

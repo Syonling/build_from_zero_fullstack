@@ -19,6 +19,16 @@ push 到 `main` 后，GitHub Actions 会自动构建并更新[网站](https://sy
 
 如果 fork 到自己的账户，先在 **Actions** 页面启用工作流，再到 **Settings → Pages** 把 **Source** 设为 **GitHub Actions**。网站路径会按仓库名自动生成，不用改配置；README 里的网站链接需要换成自己的。
 
+## 修改图片
+
+手册里的图片由脚本生成，不要直接改 SVG。修改 `scripts/diagrams/01-todo.mjs` 后运行：
+
+```bash
+npm run diagrams
+```
+
+绘图函数在 `scripts/diagrams/lib.mjs`，新项目可以直接复用。图片需要和手册里的文字、代码一起更新。
+
 ## 新增项目
 
 1. 新建 `docs/projects/02-xxx/`，在里面写 `index.md` 和各步骤。

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" role="img" aria-label="数据只在页面内流动">
+<rect x="0.5" y="0.5" width="759" height="309" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">数据只在页面内流动</text>
+<path d="M140 104V246" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="45" y="52" width="190" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="140" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">文本框</text>
+<text x="140" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">#todo-input</text>
+<path d="M380 104V246" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="285" y="52" width="190" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="380" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">脚本</text>
+<text x="380" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">app.js</text>
+<path d="M620 104V246" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="525" y="52" width="190" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="620" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">列表</text>
+<text x="620" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">#todo-list</text>
+<path d="M140 152H378" stroke="#2563eb" stroke-width="2"/>
+<path d="M378 152l-9 -5v10z" fill="#2563eb"/>
+<rect x="199" y="125" width="122" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="209" cy="135" r="9" fill="#2563eb"/>
+<text x="209" y="139" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="223" y="140" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">input.value</text>
+<rect x="150" y="160" width="220" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="260" y="173" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">点击“添加”时读取</text>
+<path d="M380 212H618" stroke="#2563eb" stroke-width="2"/>
+<path d="M618 212l-9 -5v10z" fill="#2563eb"/>
+<rect x="443" y="185" width="114" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="453" cy="195" r="9" fill="#2563eb"/>
+<text x="453" y="199" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="467" y="200" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">renderTodo</text>
+<rect x="390" y="220" width="220" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="500" y="233" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">显示到列表中</text>
+<rect x="20" y="258" width="720" height="36" rx="6" fill="#dcfce7" stroke="none"/>
+<text x="380" y="281" font-size="14" fill="#15803d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">能显示，但刷新页面后数据就没了</text>
+</svg>

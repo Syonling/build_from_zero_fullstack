@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="一次新增请求经过了哪些文件">
+<rect x="0.5" y="0.5" width="759" height="429" rx="10" fill="#f8fafc" stroke="#d1d5db"/>
+<text x="24" y="34" font-size="15" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="start" font-weight="600">一次新增请求经过了哪些文件</text>
+<path d="M110 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="32" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="110" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">测试页面</text>
+<text x="110" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">/docs</text>
+<path d="M290 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="212" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="290" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">主程序</text>
+<text x="290" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">main.py</text>
+<path d="M470 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="392" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="470" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">todo 路由</text>
+<text x="470" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">routers/todos.py</text>
+<path d="M650 104V366" stroke="#d1d5db" stroke-dasharray="4 4"/>
+<rect x="572" y="52" width="156" height="52" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="650" y="74" font-size="14" fill="#1f2937" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">内存</text>
+<text x="650" y="93" font-size="12" fill="#6b7280" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="middle">todos = []</text>
+<path d="M110 152H288" stroke="#2563eb" stroke-width="2"/>
+<path d="M288 152l-9 -5v10z" fill="#2563eb"/>
+<rect x="139" y="125" width="122" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="149" cy="135" r="9" fill="#2563eb"/>
+<text x="149" y="139" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">1</text>
+<text x="163" y="140" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">POST /todos</text>
+<path d="M290 212H468" stroke="#2563eb" stroke-width="2"/>
+<path d="M468 212l-9 -5v10z" fill="#2563eb"/>
+<rect x="337" y="185" width="86" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="347" cy="195" r="9" fill="#2563eb"/>
+<text x="347" y="199" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">2</text>
+<text x="361" y="200" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">交给路由</text>
+<path d="M470 272H648" stroke="#2563eb" stroke-width="2"/>
+<path d="M648 272l-9 -5v10z" fill="#2563eb"/>
+<rect x="519" y="245" width="82" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="529" cy="255" r="9" fill="#2563eb"/>
+<text x="529" y="259" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">3</text>
+<text x="543" y="260" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">append</text>
+<path d="M470 332H112" stroke="#2563eb" stroke-width="2"/>
+<path d="M112 332l9 -5v10z" fill="#2563eb"/>
+<rect x="216" y="305" width="148" height="20" rx="3" fill="#f8fafc" stroke="none"/>
+<circle cx="226" cy="315" r="9" fill="#2563eb"/>
+<text x="226" y="319" font-size="11" fill="#fff" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">4</text>
+<text x="240" y="320" font-size="13" fill="#2563eb" font-family="Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" text-anchor="start">201 + 新的 todo</text>
+<rect x="180" y="340" width="220" height="17" rx="3" fill="#f8fafc" stroke="none"/>
+<text x="290" y="353" font-size="12" fill="#6b7280" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">经过 main.py 返回</text>
+<rect x="20" y="378" width="720" height="36" rx="6" fill="#dcfce7" stroke="none"/>
+<text x="380" y="401" font-size="14" fill="#15803d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" font-weight="600">接口可用，但数据只在内存里</text>
+</svg>

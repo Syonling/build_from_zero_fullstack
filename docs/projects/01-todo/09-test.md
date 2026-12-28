@@ -34,6 +34,8 @@ loadTodos();
 
 `fetch` 默认使用 `GET` 方法，所以不用写 `method`。显示时复用了第 2 步的 `renderTodo`。
 
+![网页发送 GET /todos，路由执行 SELECT，把所有 todo 返回网页](./images/09-read.svg)
+
 ## 完整测试
 
 按顺序检查，每一项都要通过：
@@ -44,6 +46,10 @@ loadTodos();
 | 添加“测试存储” | 列表多了一条 | 前端能提交数据 |
 | 再刷新网页 | “测试存储”还在 | 数据没有只留在页面里 |
 | 停止后端，再启动，刷新网页 | 数据都在 | 数据没有只留在内存里 |
+
+全部通过后，网页应该是这样的：
+
+![刷新后，列表中仍有“学习全栈”和“测试存储”](./images/09-ui.svg)
 
 最后直接查看数据库，确认内容和网页一致：
 
@@ -57,17 +63,7 @@ poetry run python -m sqlite3 todo.db "SELECT * FROM todos"
 
 **全流程已经走通了。** 添加一条 todo 时，发生了这些事：
 
-```
-文本框输入
-  ↓  app.js 读取内容
-POST /todos
-  ↓  CORS 检查通过
-routers/todos.py 的 create_todo
-  ↓  INSERT
-todo.db 保存数据
-  ↓  返回 id、title、completed
-app.js 把它显示到列表
-```
+![app.js 发送 POST，main.py 交给 todos.py，INSERT 写入 todo.db，再把新的 todo 返回并显示](./images/09-write.svg)
 
 以后遇到问题，就沿着这条路线逐段检查，看数据停在了哪里。
 

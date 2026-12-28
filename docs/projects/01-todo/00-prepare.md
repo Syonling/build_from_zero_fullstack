@@ -34,11 +34,7 @@ mkdir frontend backend
 
 现在的结构：
 
-```
-todo-app/
-├─ frontend/    # 网页
-└─ backend/     # 接口和数据库
-```
+![todo-app 文件夹中有 frontend 和 backend 两个子文件夹](./images/00-tree.svg)
 
 后面提到的文件路径，都从 `todo-app/` 开始算。用编辑器打开 `todo-app` 文件夹，就可以开始写了。
 
