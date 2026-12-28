@@ -1,0 +1,26 @@
+# 维护说明
+
+写给维护这个文档站的人。只想跟着手册做项目，看 [README](./README.md) 就够了。
+
+## 本地预览
+
+需要 Node.js 20 或更高版本。
+
+```bash
+npm install
+npm run docs:dev
+```
+
+不要给预览命令加 `--host`。VitePress 1.6 依赖的 Vite 开发服务器有已知漏洞，只应在本机访问。部署后的网站是静态文件，不运行这个服务器。
+
+## 部署
+
+push 到 `main` 后，GitHub Actions 会自动构建并更新[网站](https://syonling.github.io/build_from_zero_fullstack/)，进度在仓库的 **Actions** 页面查看。
+
+如果 fork 到自己的账户，先在 **Actions** 页面启用工作流，再到 **Settings → Pages** 把 **Source** 设为 **GitHub Actions**。网站路径会按仓库名自动生成，不用改配置；README 里的网站链接需要换成自己的。
+
+## 新增项目
+
+1. 新建 `docs/projects/02-xxx/`，在里面写 `index.md` 和各步骤。
+2. 在 `docs/.vitepress/config.mts` 中添加导航和侧边栏。
+3. 在 `docs/index.md` 的 `features` 中添加项目卡片。

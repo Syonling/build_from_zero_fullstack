@@ -1,40 +1,42 @@
 # 从零做全栈
 
-一步一步完成全栈项目的引导手册，使用 VitePress 编写，push 到 GitHub 后自动部署。
+跟着手册，一步一步做出完整的全栈项目。每一步只写一小段代码，写完马上运行，看到结果再继续。
 
-## 本地预览
+**在线阅读：<https://syonling.github.io/build_from_zero_fullstack/>**
 
-需要 Node.js 20 或更高版本。
+## 项目一：Todo 待办清单
 
-```bash
-npm install
-npm run docs:dev
-```
+做一个能添加、查看、完成和删除待办的网页，走通前端、后端、数据库的完整流程。
 
-不要给预览命令加 `--host`。VitePress 1.6 依赖的 Vite 开发服务器有已知漏洞，只应在本机访问。部署后的网站是静态文件，不运行这个服务器。
+**[从这里开始 →](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/)**
 
-## 第一次部署
+| 阶段 | 你会做什么 |
+|---|---|
+| [准备](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/00-prepare.html) | 检查工具，建好项目文件夹 |
+| [前端（第 1–3 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/01-input.html) | 写一个文本框，读取输入，发送请求 |
+| [后端（第 4–6 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/04-backend.html) | 用 Poetry 创建后端，定义路由，连接前后端 |
+| [数据库（第 7–9 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/07-database.html) | 创建 SQLite 数据库，保存数据，测试存储 |
+| [完善（第 10–11 步）](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/10-update-delete.html) | 加上完成和删除，对照完整代码 |
 
-1. 在 GitHub 新建一个空仓库。免费账户需要选择 Public，才能使用 GitHub Pages。
-2. 打开仓库的 **Settings → Pages**，把 **Source** 设为 **GitHub Actions**。
-3. 在本文件夹中执行（替换成你的仓库地址）：
+## 开始之前
 
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "docs: add todo handbook"
-   git remote add origin https://github.com/<用户名>/<仓库名>.git
-   git push -u origin main
-   ```
+**需要的基础：** 看过一点 HTML、JavaScript 和 Python 就可以，不需要全栈经验。
 
-4. 在仓库的 **Actions** 页面等待部署完成，网站地址是 `https://<用户名>.github.io/<仓库名>/`。
+**需要的工具：**
 
-以后每次 push 到 `main` 都会自动更新网站，仓库名变化也不用改配置。
+- Python 3.12 或更高版本
+- Poetry 2
+- 一个代码编辑器和一个浏览器
 
-如果先 push、后设置 Pages，第一次部署会失败。设置好后，在 Actions 页面重新运行即可。
+安装和检查方法在[第 0 步](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/00-prepare.html)。
 
-## 新增项目
+## 怎么跟着做
 
-1. 新建 `docs/projects/02-xxx/`，在里面写 `index.md` 和各步骤。
-2. 在 `docs/.vitepress/config.mts` 中添加导航和侧边栏。
-3. 在 `docs/index.md` 的 `features` 中添加项目卡片。
+1. 不需要下载这个仓库。在自己的电脑上新建文件夹，跟着手册写代码。
+2. 按顺序做，每一步都接着上一步的代码。
+3. 看到“验证”就停下来运行，结果一致再继续。有些步骤会故意先让你看到报错，手册会说明。
+4. 卡住时，对照[完整代码和常见报错](https://syonling.github.io/build_from_zero_fullstack/projects/01-todo/11-summary.html)。
+
+---
+
+想修改或部署这个文档站，请看[维护说明](./CONTRIBUTING.md)。
