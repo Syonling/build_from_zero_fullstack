@@ -58,6 +58,13 @@ export default defineConfig({
         items: [{ text: '01 Todo', link: '/projects/01-todo/' }]
       }
     ],
+    socialLinks: [
+      {
+        icon: 'github',
+        link: 'https://github.com/Syonling/build_from_zero_fullstack',
+        ariaLabel: 'GitHub 项目主页'
+      }
+    ],
     sidebar: {
       '/projects/01-todo/': todoSidebar
     },

@@ -3,7 +3,7 @@ layout: home
 
 hero:
   name: 从零做全栈
-  text: 一步一步，做出完整项目
+  text: 一步步做出完整项目
   tagline: 每一步只写一小段代码，写完马上运行验证
   actions:
     - theme: brand
